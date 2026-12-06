@@ -6,17 +6,8 @@ main:
   - title: "Readings"
     url: /readings/
 
-  - title: "Learnings"
-    url: /learnings/
-
   - title: "Collections"
     url: /collections/
-
-  - title: "Mathematics"
-    url: /mathematics/
-
-  - title: "AI"
-    url: /ai/
 
   - title: "Projects"
     url: /projects/
