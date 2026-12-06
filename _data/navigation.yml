@@ -9,9 +9,6 @@ main:
   - title: "Collections"
     url: /collections/
 
-  - title: "Projects"
-    url: /projects/
-
   - title: "Publications"
     url: /publications/
 
